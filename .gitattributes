@@ -1,0 +1,2 @@
+* text=auto eol=lf
+all-MiniLM-L6-v2/** -text -filter -delta
