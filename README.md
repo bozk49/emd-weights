@@ -1,11 +1,29 @@
 # emd-weights
 
-Katalog [all-MiniLM-L6-v2](all-MiniLM-L6-v2/) zawiera model
-[sentence-transformers/all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41)
-z Hugging Face na licencji [Apache 2.0](LICENSE). Pliki modelu są zapisane bezpośrednio w Git.
-Po sklonowaniu repozytorium możesz korzystać z nich lokalnie.
+Dwa modele z Hugging Face na licencji [Apache 2.0](LICENSE).
 
-## Użycie lokalne
+| Model i karta modelu | Źródło | Wagi |
+| --- | --- | --- |
+| [all-MiniLM-L6-v2](all-MiniLM-L6-v2/README.md) | [sentence-transformers](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41) | Git |
+| [jina-embeddings-v2-base-code](jina-embeddings-v2-base-code/README.md) | [jinaai](https://huggingface.co/jinaai/jina-embeddings-v2-base-code/tree/516f4baf13dec4ddddda8631e019b5737c8bc250) | Git LFS |
+
+## Pobranie wag Jina
+
+Zainstaluj [Git LFS](https://git-lfs.com/). Jeśli masz już repozytorium, uruchom w nim
+poniższe polecenia, aby pobrać wagi Jina (około 1,77 GB).
+
+```sh
+git lfs install
+git pull --ff-only
+git lfs pull
+```
+
+Warianty ONNX znajdziesz w [katalogu onnx](jina-embeddings-v2-base-code/onnx/).
+W przypadku Transformers konfiguracja Jina odwołuje się do kodu
+[jinaai/jina-bert-v2-qk-post-norm](https://huggingface.co/jinaai/jina-bert-v2-qk-post-norm).
+Przed użyciem offline w tym trybie przygotuj również ten kod.
+
+## Użycie lokalne MiniLM
 
 Zainstaluj `sentence-transformers` i uruchom poniższy kod z głównego katalogu repozytorium.
 
@@ -20,10 +38,11 @@ print(model.encode(["An example sentence."]).shape)  # (1, 384)
 
 ```sh
 python -m pip install huggingface_hub==1.5.0
-python download_model.py
+python download_model.py minilm
+python download_model.py jina
 ```
 
 Skrypt korzysta z `snapshot_download`, pobiera przypiętą wersję modelu i sprawdza
 rozmiary oraz sumy kontrolne plików względem metadanych Hugging Face.
 Pomija jedynie źródłowy plik `.gitattributes`, ponieważ repozytorium ma własne ustawienia Git.
-Opis wariantów modelu i przykłady użycia znajdziesz w [oryginalnej karcie modelu](all-MiniLM-L6-v2/README.md).
+Bez argumentu skrypt pobiera MiniLM. Każde z poleceń pobiera tylko wybrany model.
