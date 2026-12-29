@@ -9,6 +9,12 @@ Dwa modele z Hugging Face na licencji [Apache 2.0](LICENSE).
 
 ## Pobranie wag Jina
 
+**[Pobierz jina-embeddings-v2-base-code.zip (1,42 GB)](https://github.com/bozk49/emd-weights/releases/download/jina-v2-base-code-516f4ba/jina-embeddings-v2-base-code.zip)**
+
+Rozpakuj ZIP, aby uzyskać komplet wag, tokenizer i konfigurację modelu bez Git LFS. [Wydanie na GitHubie](https://github.com/bozk49/emd-weights/releases/tag/jina-v2-base-code-516f4ba) zawiera sumę SHA-256 archiwum.
+
+### Pobranie przez Git LFS
+
 Zainstaluj [Git LFS](https://git-lfs.com/). Jeśli masz już repozytorium, uruchom w nim
 poniższe polecenia, aby pobrać wagi Jina (około 1,77 GB).
 
