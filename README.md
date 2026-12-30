@@ -62,6 +62,10 @@ Każde wydanie zawiera pełne pliki modelu z Hugging Face. Duże archiwa są pod
 | Model | Licencja | ZIP |
 | --- | --- | --- |
 | [nomic-ai/CodeRankEmbed](https://huggingface.co/nomic-ai/CodeRankEmbed/tree/3c4b60807d71f79b43f3c4363786d9493691f8b1) | mit | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-coderankembed-3c4b608) |
+| [microsoft/unixcoder-base](https://huggingface.co/microsoft/unixcoder-base/tree/5604afdc964f6c53782a6813140ade5216b99006) | apache-2.0 | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-unixcoder-base-5604afd) |
+| [Salesforce/codet5p-110m-embedding](https://huggingface.co/Salesforce/codet5p-110m-embedding/tree/d9f3a534af4252f04b10cd9f78e05037542d10f6) | bsd-3-clause | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-codet5p-110m-embedding-d9f3a53) |
+| [codesage/codesage-small-v2](https://huggingface.co/codesage/codesage-small-v2/tree/4844c2f24b25e181aa43ca058cc73dd2622565c1) | apache-2.0 | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-codesage-small-v2-4844c2f) |
+| [jinaai/jina-code-embeddings-0.5b](https://huggingface.co/jinaai/jina-code-embeddings-0.5b/tree/4db235132dafbe56a8b9c5f59b59795ecf58a4a7) | cc-by-nc-4.0 | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-jina-code-embeddings-0.5b-4db2351) |
 
 Pobieranie i składanie części wymaga Pythona 3.11+. Przykład
 
