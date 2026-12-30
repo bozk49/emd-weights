@@ -52,3 +52,23 @@ Skrypt korzysta z `snapshot_download`, pobiera przypiętą wersję modelu i spra
 rozmiary oraz sumy kontrolne plików względem metadanych Hugging Face.
 Pomija jedynie źródłowy plik `.gitattributes`, ponieważ repozytorium ma własne ustawienia Git.
 Bez argumentu skrypt pobiera MiniLM. Każde z poleceń pobiera tylko wybrany model.
+
+
+<!-- weights:start -->
+## Code embeddings ZIP downloads
+
+Każde wydanie zawiera pełne pliki modelu z Hugging Face. Duże archiwa są podzielone na części.
+
+| Model | Licencja | ZIP |
+| --- | --- | --- |
+| [nomic-ai/CodeRankEmbed](https://huggingface.co/nomic-ai/CodeRankEmbed/tree/3c4b60807d71f79b43f3c4363786d9493691f8b1) | mit | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-coderankembed-3c4b608) |
+
+Pobieranie i składanie części wymaga Pythona 3.11+. Przykład
+
+```sh
+python download_weights.py
+python download_weights.py nomic-ai/CodeRankEmbed
+```
+
+Skrypt weryfikuje SHA-256 i rozpakowuje model do katalogu `models`. Licencje i warunki użycia określają autorzy modeli. Modele Jina mają licencję CC BY-NC 4.0, a Qodo Open RAIL++-M.
+<!-- weights:end -->

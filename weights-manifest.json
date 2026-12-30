@@ -1,0 +1,17 @@
+{
+  "nomic-ai/CodeRankEmbed": {
+    "model": "nomic-ai/CodeRankEmbed",
+    "revision": "3c4b60807d71f79b43f3c4363786d9493691f8b1",
+    "license": "mit",
+    "files": 13,
+    "sha256": "3890a8dab4770d360cf7571ebad0a328e58b8fd08f73e4b00a101a6f83bd94cd",
+    "parts": [
+      {
+        "name": "CodeRankEmbed.zip",
+        "size": 507696712,
+        "sha256": "3890a8dab4770d360cf7571ebad0a328e58b8fd08f73e4b00a101a6f83bd94cd"
+      }
+    ],
+    "tag": "weights-coderankembed-3c4b608"
+  }
+}
