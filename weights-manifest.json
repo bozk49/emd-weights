@@ -73,5 +73,40 @@
       }
     ],
     "tag": "weights-jina-code-embeddings-0.5b-4db2351"
+  },
+  "jinaai/jina-code-embeddings-1.5b": {
+    "model": "jinaai/jina-code-embeddings-1.5b",
+    "revision": "39aeb4fb9b60f930934c78ae5d749a46287c248a",
+    "license": "cc-by-nc-4.0",
+    "files": 8,
+    "sha256": "390e47b36631b890b95e85bca4986c7c454ecb47085ad250ded95ae736299a13",
+    "parts": [
+      {
+        "name": "jina-code-embeddings-1.5b.zip.part001",
+        "size": 1800000000,
+        "sha256": "b994e72639557a54de875e37d35c5f3f7c3353b281f65dd9ea0e1ce51041e736"
+      },
+      {
+        "name": "jina-code-embeddings-1.5b.zip.part002",
+        "size": 680848099,
+        "sha256": "7630c8774d69877695762d949ac4577609d5e177b8b05447bd32b07f687ae573"
+      }
+    ],
+    "tag": "weights-jina-code-embeddings-1.5b-39aeb4f"
+  },
+  "Qwen/Qwen3-Embedding-0.6B": {
+    "model": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "license": "apache-2.0",
+    "files": 11,
+    "sha256": "6ae6dce5cd4589b3f6666d9d0aa113bbc7973303e0a94b95ba905e8f571c92bf",
+    "parts": [
+      {
+        "name": "Qwen3-Embedding-0.6B.zip",
+        "size": 960992461,
+        "sha256": "6ae6dce5cd4589b3f6666d9d0aa113bbc7973303e0a94b95ba905e8f571c92bf"
+      }
+    ],
+    "tag": "weights-qwen3-embedding-0.6b-97b0c61"
   }
 }
