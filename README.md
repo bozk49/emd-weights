@@ -68,6 +68,8 @@ Każde wydanie zawiera pełne pliki modelu z Hugging Face. Duże archiwa są pod
 | [jinaai/jina-code-embeddings-0.5b](https://huggingface.co/jinaai/jina-code-embeddings-0.5b/tree/4db235132dafbe56a8b9c5f59b59795ecf58a4a7) | cc-by-nc-4.0 | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-jina-code-embeddings-0.5b-4db2351) |
 | [jinaai/jina-code-embeddings-1.5b](https://huggingface.co/jinaai/jina-code-embeddings-1.5b/tree/39aeb4fb9b60f930934c78ae5d749a46287c248a) | cc-by-nc-4.0 | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-jina-code-embeddings-1.5b-39aeb4f) |
 | [Qwen/Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/tree/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3) | apache-2.0 | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-qwen3-embedding-0.6b-97b0c61) |
+| [Qodo/Qodo-Embed-1-1.5B](https://huggingface.co/Qodo/Qodo-Embed-1-1.5B/tree/00edfbba8ea9f7810af5ba914c52bc26c6c4f9fc) | other | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-qodo-embed-1-1.5b-00edfbb) |
+| [Alibaba-NLP/gte-modernbert-base](https://huggingface.co/Alibaba-NLP/gte-modernbert-base/tree/e7f32e3c00f91d699e8c43b53106206bcc72bb22) | apache-2.0 | [Pobierz](https://github.com/bozk49/emd-weights/releases/tag/weights-gte-modernbert-base-e7f32e3) |
 
 Pobieranie i składanie części wymaga Pythona 3.11+. Przykład
 

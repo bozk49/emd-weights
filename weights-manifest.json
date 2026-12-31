@@ -108,5 +108,50 @@
       }
     ],
     "tag": "weights-qwen3-embedding-0.6b-97b0c61"
+  },
+  "Qodo/Qodo-Embed-1-1.5B": {
+    "model": "Qodo/Qodo-Embed-1-1.5B",
+    "revision": "00edfbba8ea9f7810af5ba914c52bc26c6c4f9fc",
+    "license": "other",
+    "files": 18,
+    "sha256": "ee169629fed3813259c97141c88e8b10800ee4f00c42238b2727b55bfd0b23d2",
+    "parts": [
+      {
+        "name": "Qodo-Embed-1-1.5B.zip.part001",
+        "size": 1800000000,
+        "sha256": "661a0d09657b344a054c72dbe4ae51aa2eff8e534bfe2de5a2265fb41b2a615c"
+      },
+      {
+        "name": "Qodo-Embed-1-1.5B.zip.part002",
+        "size": 1800000000,
+        "sha256": "26fa88e1396ed05ab4583519a83122a806c2bfea2772108f4a0cca8400fd9df1"
+      },
+      {
+        "name": "Qodo-Embed-1-1.5B.zip.part003",
+        "size": 1766623600,
+        "sha256": "66e32f66a99b844670ee7f9480c015b79709c225d1d4fbef8a0b79fe5cfc2136"
+      }
+    ],
+    "tag": "weights-qodo-embed-1-1.5b-00edfbb"
+  },
+  "Alibaba-NLP/gte-modernbert-base": {
+    "model": "Alibaba-NLP/gte-modernbert-base",
+    "revision": "e7f32e3c00f91d699e8c43b53106206bcc72bb22",
+    "license": "apache-2.0",
+    "files": 18,
+    "sha256": "82d2fa92666d1fb30779143c04d3f89501cb7ba983a9729862187d37abd49432",
+    "parts": [
+      {
+        "name": "gte-modernbert-base.zip.part001",
+        "size": 1800000000,
+        "sha256": "a7d93351fe89d13463c74875d751afd4000aad71cb6a15187bb4a0bd3030d17e"
+      },
+      {
+        "name": "gte-modernbert-base.zip.part002",
+        "size": 185268364,
+        "sha256": "db0468b6414d36d624de34c9a4bb365681c358003422e752c57ecfebb7863cb6"
+      }
+    ],
+    "tag": "weights-gte-modernbert-base-e7f32e3"
   }
 }
