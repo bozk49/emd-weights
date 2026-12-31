@@ -76,7 +76,10 @@ Pobieranie i składanie części wymaga Pythona 3.11+. Przykład
 ```sh
 python download_weights.py
 python download_weights.py nomic-ai/CodeRankEmbed
+python download_weights.py all
 ```
+
+Argument `all` pobiera wszystkie modele kolejno. Istniejące ZIP-y o poprawnej sumie są używane ponownie.
 
 Skrypt weryfikuje SHA-256 i rozpakowuje model do katalogu `models`. Licencje i warunki użycia określają autorzy modeli. Modele Jina mają licencję CC BY-NC 4.0, a Qodo Open RAIL++-M.
 <!-- weights:end -->
