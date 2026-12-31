@@ -1,58 +1,23 @@
 # emd-weights
 
-Dwa modele z Hugging Face na licencji [Apache 2.0](LICENSE).
+## Archiwa MiniLM i Jina
 
-| Model i karta modelu | Źródło | Wagi |
-| --- | --- | --- |
-| [all-MiniLM-L6-v2](all-MiniLM-L6-v2/README.md) | [sentence-transformers](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41) | Git |
-| [jina-embeddings-v2-base-code](jina-embeddings-v2-base-code/README.md) | [jinaai](https://huggingface.co/jinaai/jina-embeddings-v2-base-code/tree/516f4baf13dec4ddddda8631e019b5737c8bc250) | Git LFS |
+| Model | ZIP bez Git LFS |
+| --- | --- |
+| all-MiniLM-L6-v2 | [Pobierz ZIP](https://github.com/bozk49/emd-weights/releases/tag/weights-all-minilm-l6-v2-1110a24) |
+| jina-embeddings-v2-base-code | [Pobierz ZIP](https://github.com/bozk49/emd-weights/releases/tag/jina-v2-base-code-516f4ba) |
 
-## Pobranie wag Jina
+Archiwa są też zapisane w głównym katalogu przez Git LFS. Oba modele mają licencję Apache 2.0.
 
-**[Pobierz jina-embeddings-v2-base-code.zip (1,42 GB)](https://github.com/bozk49/emd-weights/releases/download/jina-v2-base-code-516f4ba/jina-embeddings-v2-base-code.zip)**
+## Pobieranie
 
-Rozpakuj ZIP, aby uzyskać komplet wag, tokenizer i konfigurację modelu bez Git LFS. [Wydanie na GitHubie](https://github.com/bozk49/emd-weights/releases/tag/jina-v2-base-code-516f4ba) zawiera sumę SHA-256 archiwum.
-
-### Pobranie przez Git LFS
-
-Zainstaluj [Git LFS](https://git-lfs.com/). Jeśli masz już repozytorium, uruchom w nim
-poniższe polecenia, aby pobrać wagi Jina (około 1,77 GB).
+Python 3.11+
 
 ```sh
-git lfs install
-git pull --ff-only
-git lfs pull
+python download_weights.py all
 ```
 
-Warianty ONNX znajdziesz w [katalogu onnx](jina-embeddings-v2-base-code/onnx/).
-W przypadku Transformers konfiguracja Jina odwołuje się do kodu
-[jinaai/jina-bert-v2-qk-post-norm](https://huggingface.co/jinaai/jina-bert-v2-qk-post-norm).
-Przed użyciem offline w tym trybie przygotuj również ten kod.
-
-## Użycie lokalne MiniLM
-
-Zainstaluj `sentence-transformers` i uruchom poniższy kod z głównego katalogu repozytorium.
-
-```python
-from sentence_transformers import SentenceTransformer
-
-model = SentenceTransformer("./all-MiniLM-L6-v2", local_files_only=True)
-print(model.encode(["An example sentence."]).shape)  # (1, 384)
-```
-
-## Ponowne pobranie i weryfikacja
-
-```sh
-python -m pip install huggingface_hub==1.5.0
-python download_model.py minilm
-python download_model.py jina
-```
-
-Skrypt korzysta z `snapshot_download`, pobiera przypiętą wersję modelu i sprawdza
-rozmiary oraz sumy kontrolne plików względem metadanych Hugging Face.
-Pomija jedynie źródłowy plik `.gitattributes`, ponieważ repozytorium ma własne ustawienia Git.
-Bez argumentu skrypt pobiera MiniLM. Każde z poleceń pobiera tylko wybrany model.
-
+Skrypt pobiera wszystkie modele z manifestu, sprawdza SHA-256 i rozpakowuje do `models`.
 
 <!-- weights:start -->
 ## Code embeddings ZIP downloads

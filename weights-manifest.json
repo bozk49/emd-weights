@@ -153,5 +153,35 @@
       }
     ],
     "tag": "weights-gte-modernbert-base-e7f32e3"
+  },
+  "sentence-transformers/all-MiniLM-L6-v2": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "license": "apache-2.0",
+    "files": 29,
+    "sha256": "eecd846841bc758e2553ff71f937c092bb941f1e5298109db8fdcc73e0745421",
+    "parts": [
+      {
+        "name": "all-MiniLM-L6-v2.zip",
+        "size": 883815949,
+        "sha256": "eecd846841bc758e2553ff71f937c092bb941f1e5298109db8fdcc73e0745421"
+      }
+    ],
+    "tag": "weights-all-minilm-l6-v2-1110a24"
+  },
+  "jinaai/jina-embeddings-v2-base-code": {
+    "model": "jinaai/jina-embeddings-v2-base-code",
+    "revision": "516f4baf13dec4ddddda8631e019b5737c8bc250",
+    "license": "apache-2.0",
+    "files": 17,
+    "sha256": "3d492c71bf057d57426d2cbd860eea1b7dddd8869ffc5b8cf14f91129fe57b58",
+    "tag": "jina-v2-base-code-516f4ba",
+    "parts": [
+      {
+        "name": "jina-embeddings-v2-base-code.zip",
+        "size": 1418658187,
+        "sha256": "3d492c71bf057d57426d2cbd860eea1b7dddd8869ffc5b8cf14f91129fe57b58"
+      }
+    ]
   }
 }

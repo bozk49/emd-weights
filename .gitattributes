@@ -1,6 +1,2 @@
 * text=auto eol=lf
-all-MiniLM-L6-v2/** -text -filter -delta
-jina-embeddings-v2-base-code/** -text
-jina-embeddings-v2-base-code/*.safetensors filter=lfs diff=lfs merge=lfs -text
-jina-embeddings-v2-base-code/*.bin filter=lfs diff=lfs merge=lfs -text
-jina-embeddings-v2-base-code/onnx/*.onnx filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
